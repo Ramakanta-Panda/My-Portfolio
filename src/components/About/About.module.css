@@ -1,0 +1,56 @@
+.about {
+    background: var(--bg-color);
+    color: var(--text-color);
+}
+
+.container {
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 1rem 2rem;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    align-items: center;
+    gap: 40px;
+}
+
+.imageWrapper {
+    display: flex;
+    justify-content: center;
+}
+
+.profileImage {
+    width: 280px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid var(--primary-color);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.content {
+    text-align: left;
+}
+
+.title {
+    font-size: 2.2rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.subtitle {
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+.highlight {
+    color: var(--primary-color);
+    font-weight: bold;
+}
+
+.description {
+    line-height: 1.6;
+    font-size: 1rem;
+    margin-bottom: 25px;
+    text-align: justify;
+}

@@ -1,0 +1,161 @@
+.hero {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 80vh;
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 1rem 2rem;
+    color: var(--text-color);
+    overflow: hidden;
+}
+
+/* Logo in center as background */
+.logo {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 520px;
+    height: 520px;
+    transform: translate(-50%, -50%);
+    opacity: 0.7;
+    z-index: 0;
+    pointer-events: none;
+    user-select: none;
+}
+
+.icon_sec {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    z-index: 1;
+}
+
+.iconLink {
+  text-decoration: none;
+  font-size: 28px;
+  transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.iconLink:hover {
+  transform: scale(1.2);
+}
+
+
+/* Content in front */
+.content {
+    z-index: 1;
+    max-width: 600px;
+    text-align: left;
+}
+
+.name {
+    font-size: 3rem;
+    font-weight: 800;
+    color: #2c2f4c;
+    margin-bottom: 1rem;
+}
+
+.subtitle {
+    font-style: italic;
+    font-size: 1.25rem;
+    margin-bottom: 2.5rem;
+    color: #4c4f65;
+}
+
+.aboutBtn {
+    background: linear-gradient(45deg, #ff4e50, #f9d423);
+    color: white;
+    font-weight: 600;
+    padding: 0.75rem 1.5rem;
+    cursor: pointer;
+    font-size: 1rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    transition: transform 0.2s ease, background 0.3s ease;
+}
+
+.aboutBtn:hover {
+    transform: translateX(5px);
+    background: linear-gradient(45deg, #f12711, #f5af19);
+}
+
+/* ==================== */
+/* Responsive Styles    */
+/* ==================== */
+
+/* Large tablets (≤992px) */
+@media screen and (max-width: 992px) {
+    .hero {
+       height: 30vh;
+    }
+    .name {
+        font-size: 2.5rem;
+    }
+    .subtitle {
+        font-size: 1.1rem;
+    }
+    .logo {
+        width: 400px;
+        height: 400px;
+    }
+}
+
+/* Tablets & large mobiles (≤768px) */
+@media screen and (max-width: 768px) {
+    .hero {
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+        height: auto;
+        padding: 3rem 1rem;
+    }
+    .content {
+        max-width: 100%;
+    }
+    .icon_sec {
+        flex-direction: row;
+        justify-content: center;
+        gap: 1.5rem;
+        margin-top: 2rem;
+    }
+    .logo {
+        width: 300px;
+        height: 300px;
+        opacity: 0.6;
+    }
+    .name {
+        font-size: 2.2rem;
+    }
+    .subtitle {
+        font-size: 1rem;
+        margin-bottom: 2rem;
+    }
+}
+
+/* Small mobiles (≤576px) */
+@media screen and (max-width: 576px) {
+    .hero {
+        padding: 2rem 1rem;
+    }
+    .name {
+        font-size: 1.8rem;
+    }
+    .subtitle {
+        font-size: 0.95rem;
+    }
+    .logo {
+        width: 220px;
+        height: 220px;
+        opacity: 0.5;
+    }
+    .aboutBtn {
+        font-size: 0.9rem;
+        padding: 0.6rem 1rem;
+    }
+    .icon {
+        font-size: 1.5rem;
+    }
+}

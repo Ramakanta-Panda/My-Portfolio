@@ -1,0 +1,196 @@
+.navbar {
+    width: 100%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    backdrop-filter: blur(8px);
+}
+
+.nav_container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 1rem 2rem;
+}
+
+.left_nav img {
+    width: 3.5rem;
+    cursor: pointer;
+}
+
+.mid_nav {
+    display: flex;
+    gap: 2rem;
+}
+
+.nav_link {
+    font-size: 1rem;
+    font-weight: 600;
+    display: block;
+    padding: 10px 0;
+    position: relative;
+    color: var(--text-color) !important;
+    transition: color 0.35s ease;
+}
+
+/* Pseudo-elements for underline effect */
+.nav_link::before,
+.nav_link::after {
+    content: "";
+    position: absolute;
+    bottom: 11px;
+    right: 0;
+    left: auto;
+    width: 0;
+    height: 3px;
+    z-index: 2;
+    transition: all 0.25s cubic-bezier(0.694, 0.048, 0.335, 1);
+}
+
+.nav_link::before {
+    background-color: #235aa6;
+    transition-delay: 0.15s;
+}
+
+.nav_link::after {
+    background-color: #f25757;
+}
+
+/* Hover effect to animate the lines */
+.nav_link:hover::before,
+.nav_link:hover::after {
+    width: 100%;
+    left: 0;
+    right: auto;
+}
+
+.nav_link:hover {
+    color: #235aa6;
+}
+
+/* Active link (optional) */
+.active {
+    color: #235aa6;
+}
+
+.right_nav {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.themeToggle {
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    color: var(--text-color);
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.themeToggle:hover {
+    transform: rotate(20deg);
+}
+
+.resume_btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    border: 2px solid #235aa6;
+    padding: 0.75rem 1.5rem;
+    color: #235aa6;
+    font-size: 1rem;
+    font-weight: 600;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.download_icon {
+    font-size: 1.25rem;
+    stroke-width: 1;
+}
+
+.resume_btn:hover {
+    background-color: #235aa6;
+    color: #fff;
+    transform: translateY(-2px);
+}
+
+.resume_btn:active {
+    transform: scale(0.97);
+}
+
+.resume_btn:hover .download_icon {
+    transform: translateY(2px);
+}
+
+
+.mobile_menu {
+    display: none;
+}
+
+@media screen and (max-width:576px) {
+    .nav_container {
+        padding: 0.8rem 1rem;
+    }
+
+    .left_nav img {
+        width: 3rem;
+    }
+
+    .nav_link {
+        font-size: 0.95rem;
+    }
+
+    .resume_btn {
+        padding: 0.4rem 0.8rem;
+        font-size: 0.85rem;
+    }
+}
+
+@media screen and (max-width:768px) {
+    .mobile_menu {
+        display: block;
+        font-size: 1.5rem;
+        color: var(--text-color);
+    }
+
+    .web_nav {
+        display: none;
+    }
+
+    .mob_nav {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        background-color: var(--bg-color);
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 1rem;
+        padding: 1rem 0;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        animation: slideDown 0.3s ease forwards;
+    }
+}
+
+
+@media screen and (max-width:992px) {}
+
+@media screen and (max-width:1200px) {}
+
+/* Slide down animation */
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
